@@ -149,6 +149,6 @@ Built on top of **ParadiseVI Continued** and the **VIctory** community runtime, 
 
 ## Credits & License
 
-- Built upon **ParadiseVI Continued** (`ProjectParadiseVI/mandy`) and **VIctory** (`Marvisak/VIctory`) and its community forks (`VIctory-NVIDIA`, `VIctory-7900XTX`, `victory-fork`, `VIctory-Belobug-AMD`, `vilocity`, `aki-runtime`, `rpf9-explorer`, `Mesa`, `LLVM`, `SPIRV-Tools`, `libHttpClient`). See [d3d12/README.md](d3d12/README.md) for full per-commit attribution.
+- Built upon **Leonida Continued** (`ProjectParadiseVI/mandy`) and **VIctory** (`Marvisak/VIctory`) and its community forks (`VIctory-NVIDIA`, `VIctory-7900XTX`, `victory-fork`, `VIctory-Belobug-AMD`, `vilocity`, `aki-runtime`, `rpf9-explorer`, `Mesa`, `LLVM`, `SPIRV-Tools`, `libHttpClient`). See [d3d12/README.md](d3d12/README.md) for full per-commit attribution.
 - Licensed under **GPL-3.0-or-later** ([LICENSE](LICENSE)). Third-party components retain their respective licenses.
 - Grand Theft Auto and all related trademarks belong to their respective owners. This project is not affiliated with or endorsed by them.
