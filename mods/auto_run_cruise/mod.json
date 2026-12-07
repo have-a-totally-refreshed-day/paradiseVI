@@ -1,0 +1,5 @@
+{
+  "name": "Auto-Run & Cruise Control (F7)",
+  "enabled": false,
+  "script": "main.lua"
+}

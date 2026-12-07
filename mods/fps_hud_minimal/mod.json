@@ -1,0 +1,5 @@
+{
+  "name": "Minimal Vice FPS HUD (F8)",
+  "enabled": false,
+  "script": "main.lua"
+}

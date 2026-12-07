@@ -1,0 +1,5 @@
+{
+  "name": "Timelapse Auto-Screenshotter",
+  "enabled": false,
+  "script": "main.lua"
+}

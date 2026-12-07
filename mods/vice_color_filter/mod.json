@@ -1,0 +1,5 @@
+{
+  "name": "Vice Color Filter & Night Dimmer",
+  "enabled": false,
+  "script": "main.lua"
+}

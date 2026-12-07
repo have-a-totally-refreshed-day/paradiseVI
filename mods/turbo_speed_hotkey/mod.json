@@ -1,0 +1,5 @@
+{
+  "name": "Turbo Fast-Forward Hotkey (PageUp/End)",
+  "enabled": false,
+  "script": "main.lua"
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Cinematic Letterbox & Photo Mode (F10/F11)",
+  "enabled": false,
+  "script": "main.lua"
+}

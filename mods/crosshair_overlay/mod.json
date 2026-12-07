@@ -1,0 +1,5 @@
+{
+  "name": "Custom Neon Crosshair (Home)",
+  "enabled": false,
+  "script": "main.lua"
+}

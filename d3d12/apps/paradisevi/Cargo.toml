@@ -1,0 +1,42 @@
+[package]
+name = "paradisevi"
+description = "Command-line front end: inspect, census, convert, run."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+paradisevi-core.workspace = true
+paradisevi-pe.workspace = true
+paradisevi-loader.workspace = true
+paradisevi-hle.workspace = true
+paradisevi-gpu.workspace = true
+paradisevi-lua.workspace = true
+paradisevi-menu.workspace = true
+paradisevi-shader = { workspace = true, features = ["host"] }
+paradisevi-game.workspace = true
+anyhow.workspace = true
+blake3.workspace = true
+memchr.workspace = true
+clap.workspace = true
+walkdir.workspace = true
+
+[features]
+# NVIDIA DLSS for the title's upscale (PARADISEVI_UPSCALE=dlss); needs PARADISEVI_DLSS_SDK.
+dlss = ["paradisevi-gpu/dlss"]
+# Debug-level logs and the debugging switches (frame capture, stack dumps,
+# the host debug layer, scripted keys). Off in a plain release build.
+diagnostics = [
+    "paradisevi-core/diagnostics",
+    "paradisevi-hle/diagnostics",
+    "paradisevi-loader/diagnostics",
+    "paradisevi-shader/diagnostics",
+]
+
+# mimalloc as the process allocator (off by default: the system allocator).
+mimalloc = ["paradisevi-hle/mimalloc"]
+
+[lints]
+workspace = true

@@ -1,0 +1,5 @@
+{
+  "name": "Speedrun & Session Timer (Num0/NumSub)",
+  "enabled": false,
+  "script": "main.lua"
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Jason as Mandy",
+  "enabled": false,
+  "game_version": "1.0.2.1",
+  "archetype_swaps": [
+    { "from": "player_story000_01", "to": "cs_mandy", "when": "always" },
+    { "from": "cs_jason", "to": "cs_mandy", "when": "always" }
+  ]
+}

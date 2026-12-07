@@ -1,0 +1,5 @@
+{
+  "name": "Slow Motion Hotkey (F6)",
+  "enabled": false,
+  "script": "main.lua"
+}

@@ -1,0 +1,19 @@
+# Copy to `paradisevi.toml` (git-ignored) and point it at YOUR files.
+# Every path must be OUTSIDE the repository; the tools refuse otherwise.
+# Environment variables (shown below) take precedence over this file.
+# PARADISEVI_CONFIG selects a different config file.
+
+[paths]
+# Your own dump of the title.     env: PARADISEVI_GAME_DIR
+game_dir = 'D:\paradisevi-data\game'
+
+# Derived data. Default: %LOCALAPPDATA%\paradisevi\cache.   env: PARADISEVI_CACHE_DIR
+# cache_dir = 'D:\paradisevi-data\cache'
+
+# What titles save (persistent local storage), kept apart from the cache.
+# Default: %LOCALAPPDATA%\paradisevi\data.   env: PARADISEVI_DATA_DIR
+# data_dir = 'D:\paradisevi-data\data'
+
+# Other Xbox Series titles used to test platform-level code.
+# env: PARADISEVI_TEST_TITLES (separated by ';')
+test_titles = []

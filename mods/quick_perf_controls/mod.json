@@ -1,0 +1,5 @@
+{
+  "name": "Quick Perf & Sharpness Controls",
+  "enabled": false,
+  "script": "main.lua"
+}

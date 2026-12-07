@@ -1,0 +1,5 @@
+{
+  "name": "Live Input Overlay (WASD + Pad)",
+  "enabled": false,
+  "script": "main.lua"
+}
